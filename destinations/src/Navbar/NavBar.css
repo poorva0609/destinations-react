@@ -1,0 +1,18 @@
+.nav{
+    display:flex;
+    gap:900px;
+    
+    flex-direction:row;
+    
+    color:white;
+}
+
+.el{
+    display:flex;
+    -ms-flex-item-align: center;
+    flex: row;
+    gap:50px;
+    margin:10px;
+    padding-top:20px;
+    
+}

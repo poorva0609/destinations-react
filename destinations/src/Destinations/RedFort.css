@@ -1,0 +1,20 @@
+
+
+img{
+   border-radius: 10%;
+  height: 200px;
+  width: 330px;
+  margin: 10px;
+  padding: 10px;
+}
+
+.photo{
+      display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+h1{
+    color:white;
+}
